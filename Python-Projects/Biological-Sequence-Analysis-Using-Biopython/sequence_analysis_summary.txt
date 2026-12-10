@@ -1,0 +1,13 @@
+DNA SEQUENCE ANALYSIS SUMMARY
+=============================
+
+Sequence ID: JF798500.1
+Sequence length: 859 bp
+
+Nucleotide counts:
+A: 175
+T: 160
+G: 255
+C: 269
+
+GC content: 61.00%
